@@ -1,0 +1,8 @@
+D:\Escritorio\MATHIASxd\EJERCICIO1\EJERCICIO1\bin\Debug\EJERCICIO1.exe.config
+D:\Escritorio\MATHIASxd\EJERCICIO1\EJERCICIO1\bin\Debug\EJERCICIO1.exe
+D:\Escritorio\MATHIASxd\EJERCICIO1\EJERCICIO1\bin\Debug\EJERCICIO1.pdb
+D:\Escritorio\MATHIASxd\EJERCICIO1\EJERCICIO1\obj\Debug\EJERCICIO1.csproj.AssemblyReference.cache
+D:\Escritorio\MATHIASxd\EJERCICIO1\EJERCICIO1\obj\Debug\EJERCICIO1.csproj.CoreCompileInputs.cache
+D:\Escritorio\MATHIASxd\EJERCICIO1\EJERCICIO1\obj\Debug\EJERCICIO1.exe
+D:\Escritorio\MATHIASxd\EJERCICIO1\EJERCICIO1\obj\Debug\EJERCICIO1.pdb
+D:\Escritorio\MATHIASxd\EJERCICIO1\EJERCICIO1\obj\Debug\EJERCICIO1.exe.config
